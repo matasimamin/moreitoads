@@ -16,7 +16,7 @@ export async function POST(request: Request) {
     const smtpPass = process.env.MAIL_PASS;
 
     const transporter = nodemailer.createTransport({
-      host: "smtp.hostinger.com",
+      host: "smtp.purelymail.com",
       port: 465,
       secure: true,
       auth: {
